@@ -3,4 +3,4 @@ https://adventofcode.com/2026
 
 Advent Code solutions without optimization, exceptions handling nor comments.
 
-Just raw solutions.
+Just raw, ugly, quick solutions.
